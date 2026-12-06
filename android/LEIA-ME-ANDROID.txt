@@ -1,0 +1,17 @@
+APP ANDROID (WebView) — Lobo-guará no Cerrado
+
+1) Android Studio > New Project > "Empty Views Activity"
+   Name: Lobo   Package: com.example.lobo   Language: Kotlin   (Minimum SDK 24+)
+2) Substitua o conteúdo de app/src/main/java/com/example/lobo/MainActivity.kt
+   pelo arquivo MainActivity.kt desta pasta.
+3) Em app/src/main/AndroidManifest.xml faça 3 mudanças (mantenha o resto):
+   a) antes de <application>, adicione:
+        <uses-permission android:name="android.permission.INTERNET"/>
+   b) dentro de <application ...>, adicione:
+        android:usesCleartextTraffic="true"
+   c) dentro de <activity ...>, adicione:
+        android:screenOrientation="sensorLandscape"
+4) Ligue o servidor no computador (node server.js), conecte o celular no MESMO Wi-Fi,
+   rode o app (Run ▶ ou Build > Build APK) e digite o endereço que o servidor mostrou
+   (ex.: 192.168.0.15:3000). O endereço fica salvo. Botão "voltar" = trocar servidor.
+   (No emulador do Android Studio o computador é 10.0.2.2:3000.)
